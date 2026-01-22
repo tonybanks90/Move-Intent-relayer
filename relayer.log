@@ -1,0 +1,13 @@
+
+> intent-relayer@1.0.0 start
+> ts-node src/index.ts
+
+[Aptos SDK] It is recommended that private keys are AIP-80 compliant (https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-80.md). You can fix the private key by formatting it with `PrivateKey.formatPrivateKey(privateKey: string, type: 'ed25519' | 'secp256k1'): string`.
+🤖 Relayer Service Initialized: 0xbd128d4f1dbb87783658bed4a4046f3811015952110f321863c34f161eb07611
+💰 Checking Relayer Balances...
+🔄 Starting Matching Loop...
+🚀 Relayer Service running on port 3001
+   - MOVE: 1999682.5435
+   - WETH.e: 10.3922
+   - USDC.e: 14994.4911
+   - USDT.e: 13489.2638
